@@ -3,14 +3,14 @@
   "2026-10-31",
   "2027-04-30"
  ],
- "today": "2026-11-30",
- "elapsed_days": 30,
+ "today": "2026-12-01",
+ "elapsed_days": 31,
  "total_days": 181,
- "pct": 16.6,
- "events": 890,
+ "pct": 17.1,
+ "events": 902,
  "forced": 369,
- "next_look": "2026-11-30",
- "look_number": 1,
- "boundary": 4.801,
+ "next_look": "2026-12-31",
+ "look_number": 2,
+ "boundary": 3.395,
  "note": "progress only \u2014 no return, t or z is computed here"
 }
