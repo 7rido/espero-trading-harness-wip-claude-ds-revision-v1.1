@@ -6,13 +6,13 @@
  "window_state": "open",
  "ledger_exists": true,
  "ledger_bytes": 9725,
- "events": 927,
- "days_with_events": 33,
+ "events": 953,
+ "days_with_events": 34,
  "first_day": "2026-10-30",
- "last_day": "2026-12-01",
- "forced_down_breaks": 385,
+ "last_day": "2026-12-02",
+ "forced_down_breaks": 390,
  "complete_holds": {
-  "4h": 283,
+  "4h": 284,
   "12h": 133,
   "1d": 0
  },
